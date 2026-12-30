@@ -1,0 +1,86 @@
+[/]
+alttab-switcher-delay=100
+enabled-applets=['panel1:left:0:menu@cinnamon.org:0', 'panel1:left:1:separator@cinnamon.org:1', 'panel1:left:2:grouped-window-list@cinnamon.org:2', 'panel1:right:0:systray@cinnamon.org:3', 'panel1:right:1:xapp-status@cinnamon.org:4', 'panel1:right:2:notifications@cinnamon.org:5', 'panel1:right:3:printers@cinnamon.org:6', 'panel1:right:4:removable-drives@cinnamon.org:7', 'panel1:right:5:keyboard@cinnamon.org:8', 'panel1:right:6:favorites@cinnamon.org:9', 'panel1:right:7:network@cinnamon.org:10', 'panel1:right:8:sound@cinnamon.org:11', 'panel1:right:9:power@cinnamon.org:12', 'panel1:right:10:calendar@cinnamon.org:13', 'panel1:right:11:cornerbar@cinnamon.org:14']
+favorite-apps=['org.gnome.Calculator.desktop', 'org.x.clockenstein.Calendar.desktop', 'org.x.editor.desktop', 'mintinstall.desktop', 'cinnamon-settings.desktop', 'google-chrome.desktop']
+next-applet-id=15
+
+[desktop/a11y/magnifier]
+mag-factor=1.0
+
+[desktop/a11y/mouse]
+dwell-click-mode-lock=false
+
+[desktop/applications/calculator]
+exec='gnome-calculator'
+
+[desktop/applications/terminal]
+exec='env GLFW_IM_MODULE=ibus kitty'
+exec-arg='--'
+
+[desktop/background]
+background-mode='mirror'
+picture-options='zoom'
+
+[desktop/input-sources]
+sources=[('xkb', 'us'), ('ibus', 'Unikey')]
+
+[desktop/interface]
+cursor-blink-time=1200
+cursor-theme='Bibata-Modern-Classic'
+font-name='Inter 10'
+gtk-theme='Mint-Y-Dark-Purple'
+icon-theme='Mint-Y-Purple'
+toolkit-accessibility=false
+
+[desktop/keybindings]
+custom-list=['custom0']
+
+[desktop/keybindings/custom-keybindings/custom0]
+binding=['<Super>v']
+command='/home/winky/.local/bin/clippy-history toggle'
+name='Clippy history'
+
+[desktop/keybindings/media-keys]
+area-screenshot-clip=['<Control><Shift>Print', '<Alt><Shift>a']
+
+[desktop/media-handling]
+autorun-never=false
+
+[desktop/peripherals/keyboard]
+delay=uint32 500
+repeat-interval=uint32 30
+
+[desktop/screensaver]
+layout-group=0
+lock-enabled=true
+
+[desktop/sound]
+event-sounds=false
+
+[desktop/wm/preferences]
+min-window-opacity=30
+titlebar-font='Inter Medium 10'
+
+[gestures]
+swipe-down-2='PUSH_TILE_DOWN::end'
+swipe-down-3='TOGGLE_OVERVIEW::end'
+swipe-down-4='VOLUME_DOWN::end'
+swipe-left-2='PUSH_TILE_LEFT::end'
+swipe-left-3='WORKSPACE_NEXT::end'
+swipe-left-4='WINDOW_WORKSPACE_PREVIOUS::end'
+swipe-right-2='PUSH_TILE_RIGHT::end'
+swipe-right-3='WORKSPACE_PREVIOUS::end'
+swipe-right-4='WINDOW_WORKSPACE_NEXT::end'
+swipe-up-2='PUSH_TILE_UP::end'
+swipe-up-3='TOGGLE_EXPO::end'
+swipe-up-4='VOLUME_UP::end'
+tap-3='MEDIA_PLAY_PAUSE::end'
+
+[muffin]
+draggable-border-width=10
+
+[screenshot]
+save-directory='file:///home/winky/Pictures'
+
+[theme]
+name='Mint-Y-Dark-Purple'
